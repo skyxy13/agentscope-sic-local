@@ -1,0 +1,4 @@
+agentscope==2.0.13
+mcp==2.4.1
+httpx==0.28.1
+httpx2==2.12.0
