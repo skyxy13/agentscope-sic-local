@@ -4,7 +4,7 @@ An example for [SIC issue 111](https://github.com/siccfo/sic-escrow/issues/111).
 
 ## Reproduce
 
-The Node lockfile pins sic-escrow-mcp 0.1.1 and overrides Zod to 4.6.7 throughout. This example uses the published MCP server via stdio. It never needs a real wallet or blockchain funds.
+The Node lockfile pins sic-escrow-mcp 0.1.2, Zod 4.6.7 and ws 8.23.4. This example uses the published MCP server via stdio. It never needs a real wallet or blockchain funds.
 
 Start in an empty folder holding the example files. Use Python 3.12, Node 24, Foundry 1.11.0 (forge and anvil on PATH) and solc 0.8.26. Work in a fresh Python environment.
 

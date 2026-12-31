@@ -1,4 +1,4 @@
-"""Local-only AgentScope roles for sic-escrow-mcp 0.1.1."""
+"""Local-only AgentScope roles for sic-escrow-mcp 0.1.2."""
 import asyncio
 from contextlib import asynccontextmanager
 from pathlib import Path

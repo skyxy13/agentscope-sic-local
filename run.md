@@ -1,6 +1,21 @@
-# Local reproduction on December 29, 2026
+# Local reproduction on January 1, 2027 (UTC+8)
 
-Windows, Python 3.12, AgentScope 2.0.13, MCP 2.4.1, Node 24.14.0, sic-escrow-mcp 0.1.1 and Zod 4.6.7. The run used the upstream DeployLocal fixture at revision 834b12def092c0008672f57defca35391e0a1e04. The Windows Python process used a fallback for unresponsive OS platform queries. All assets are disposable mock units on Anvil chain 31337. No live transaction was made.
+This run used Python 3.12, AgentScope 2.0.13, MCP 2.4.1, Node 24.14.0, sic-escrow-mcp 0.1.2, Zod 4.6.7 and ws 8.23.4. The local Anvil deployment used the pinned upstream fixture at 834b12def092c0008672f57defca35391e0a1e04. Windows platform queries used the same local fallback as in the December sample. All balances are mock token units.
+
+## python -m unittest -v test_sic
+
+    test_ambient_keys_removed (test_sic.Boundaries.test_ambient_keys_removed) ... ok
+    test_cross_role_denied (test_sic.Boundaries.test_cross_role_denied) ... ok
+    test_incorrect_answer_denied (test_sic.Boundaries.test_incorrect_answer_denied) ... ok
+    test_mainnet_denied (test_sic.Boundaries.test_mainnet_denied) ... ok
+    test_remote_denied (test_sic.Boundaries.test_remote_denied) ... ok
+    test_status_must_be_submitted (test_sic.Boundaries.test_status_must_be_submitted) ... ok
+    test_wrong_payload_denied (test_sic.Boundaries.test_wrong_payload_denied) ... ok
+    
+    ----------------------------------------------------------------------
+    Ran 7 tests in 0.008s
+    
+    OK
 
 ## python demo.py
 
@@ -24,18 +39,3 @@ Windows, Python 3.12, AgentScope 2.0.13, MCP 2.4.1, Node 24.14.0, sic-escrow-mcp
     Task 1 Submitted
     Task 1 Submitted
     Wrong answer rejected, no approval or payment.
-
-## python -m unittest -v test_sic
-
-    test_ambient_keys_removed (test_sic.Boundaries.test_ambient_keys_removed) ... ok
-    test_cross_role_denied (test_sic.Boundaries.test_cross_role_denied) ... ok
-    test_incorrect_answer_denied (test_sic.Boundaries.test_incorrect_answer_denied) ... ok
-    test_mainnet_denied (test_sic.Boundaries.test_mainnet_denied) ... ok
-    test_remote_denied (test_sic.Boundaries.test_remote_denied) ... ok
-    test_status_must_be_submitted (test_sic.Boundaries.test_status_must_be_submitted) ... ok
-    test_wrong_payload_denied (test_sic.Boundaries.test_wrong_payload_denied) ... ok
-    
-    ----------------------------------------------------------------------
-    Ran 7 tests in 0.005s
-    
-    OK
